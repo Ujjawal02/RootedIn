@@ -2,7 +2,7 @@
 
 A tree sponsorship platform. Users sponsor trees, admins review requests and assign farmers, and farmers post dated photo updates that sponsors can follow.
 
-**Live demo:** [deployed link]
+**Live Demo:** [RootedIn](https://rooted-in.vercel.app/)
 
 ## Features
 
